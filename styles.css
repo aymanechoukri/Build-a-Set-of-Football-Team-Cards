@@ -1,0 +1,21 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('img/ChatGPT\ Image\ 10\ nov.\ 2025\,\ 14_47_21.png');
+}
+
+@media (max-width: 740px) {
+    .my-custom-heading {
+        flex-direction: column;
+        gap: 2px;
+    }
+    
+    .cards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+}
